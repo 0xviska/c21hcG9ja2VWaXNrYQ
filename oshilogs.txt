@@ -12,71 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Viska =====
-[1]Viska       |16:24:29 | 30-11-2026| login OK @viskamiranda | score=3610 rank=2209
-[1]Viska       |16:24:29 | 30-11-2026| serverTime=2026-11-30T16:24:29.000Z local=2026-11-30T16:24:29.688Z
+[1]Viska       |23:20:26 | 01-12-2026| login OK @viskamiranda | score=3810 rank=2076
+[1]Viska       |23:20:26 | 01-12-2026| serverTime=2026-12-01T23:20:25.000Z local=2026-12-01T23:20:26.013Z
 --> [1]Viska menjalankan: Claim Daily
-[1]Viska       |16:24:31 | 30-11-2026| daily: OK +10 poin score=3620
---> [1]Viska menjalankan: Auto All Tasks (19 pending)
-[1]Viska       |16:24:32 | 30-11-2026| [1/19] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438030242972773
-[1]Viska       |16:24:32 | 30-11-2026| delay 10s...
-[1]Viska       |16:24:44 | 30-11-2026| [2/19] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438400695242388
-[1]Viska       |16:24:44 | 30-11-2026| delay 10s...
-[1]Viska       |16:24:55 | 30-11-2026| [3/19] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438301502022676
-[1]Viska       |16:24:55 | 30-11-2026| delay 10s...
-[1]Viska       |16:25:07 | 30-11-2026| [4/19] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438185562588320
-[1]Viska       |16:25:07 | 30-11-2026| delay 10s...
-[1]Viska       |16:25:19 | 30-11-2026| [5/19] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438454551854721
-[1]Viska       |16:25:19 | 30-11-2026| delay 10s...
-[1]Viska       |16:25:30 | 30-11-2026| [6/19] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438388806482572
-[1]Viska       |16:25:30 | 30-11-2026| delay 10s...
-[1]Viska       |16:25:42 | 30-11-2026| [7/19] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438547567725244
-[1]Viska       |16:25:42 | 30-11-2026| delay 10s...
-[1]Viska       |16:25:54 | 30-11-2026| [8/19] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438436189380109
-[1]Viska       |16:25:54 | 30-11-2026| delay 10s...
-[1]Viska       |16:26:06 | 30-11-2026| [9/19] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438708439152924
-[1]Viska       |16:26:06 | 30-11-2026| delay 10s...
-[1]Viska       |16:26:17 | 30-11-2026| [10/19] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438505737108840
-[1]Viska       |16:26:17 | 30-11-2026| delay 10s...
-[1]Viska       |16:26:28 | 30-11-2026| [11/19] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438750584134616
-[1]Viska       |16:26:28 | 30-11-2026| delay 10s...
-[1]Viska       |16:26:40 | 30-11-2026| [12/19] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438676257931891
-[1]Viska       |16:26:40 | 30-11-2026| delay 10s...
-[1]Viska       |16:26:51 | 30-11-2026| [13/19] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438657511138224
-[1]Viska       |16:26:51 | 30-11-2026| delay 10s...
-[1]Viska       |16:27:03 | 30-11-2026| [14/19] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438986829926700
-[1]Viska       |16:27:03 | 30-11-2026| delay 10s...
-[1]Viska       |16:27:14 | 30-11-2026| [15/19] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438866942332313
-[1]Viska       |16:27:14 | 30-11-2026| delay 10s...
-[1]Viska       |16:27:26 | 30-11-2026| [16/19] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127439006745140709
-[1]Viska       |16:27:26 | 30-11-2026| delay 10s...
-[1]Viska       |16:27:37 | 30-11-2026| [17/19] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127438782558776533
-[1]Viska       |16:27:37 | 30-11-2026| delay 10s...
-[1]Viska       |16:27:49 | 30-11-2026| [18/19] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127439090908983365
-[1]Viska       |16:27:49 | 30-11-2026| delay 10s...
-[1]Viska       |16:28:00 | 30-11-2026| [19/19] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/viskamiranda/status/2127439102743899214
-[1]Viska       |16:28:00 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Viska       |16:28:01 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/viskamiranda/status/2127438920304321461
+[1]Viska       |23:20:27 | 01-12-2026| daily: OK +10 poin score=3820
+--> [1]Viska menjalankan: Auto All Tasks (4 pending)
+[1]Viska       |23:20:28 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/viskamiranda/status/2127905140313377374
+[1]Viska       |23:20:28 | 01-12-2026| delay 10s...
+[1]Viska       |23:20:39 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/viskamiranda/status/2127905337766284628
+[1]Viska       |23:20:39 | 01-12-2026| delay 10s...
+[1]Viska       |23:20:51 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/viskamiranda/status/2127905254874279455
+[1]Viska       |23:20:51 | 01-12-2026| delay 10s...
+[1]Viska       |23:21:02 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/viskamiranda/status/2127905582842234363
+[1]Viska       |23:21:02 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Viska       |23:21:03 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/viskamiranda/status/2127905428539690514
 --> [1]Viska menjalankan: Watch Anime
-[1]Viska       |16:28:02 | 30-11-2026| watch: semua video sudah completed
+[1]Viska       |23:21:04 | 01-12-2026| watch: semua video sudah completed
 --> [1]Viska menjalankan: Read Article
-[1]Viska       |16:28:03 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Viska       |16:28:04 | 30-11-2026| mint eligibility: {"userId":"1917959156587483136","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@viskamiranda","status":"submitted","revision":"e3d02e1f-b59f-4e1a-b890-3aab6039f
-[1]Viska       |16:28:04 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Viska       |23:21:06 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Viska       |23:21:06 | 01-12-2026| mint eligibility: {"userId":"1917959156587483136","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@viskamiranda","status":"submitted","revision":"e3d02e1f-b59f-4e1a-b890-3aab6039f
+[1]Viska       |23:21:06 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Viska menjalankan: Quiz Anime
 --> [1]Viska menjalankan: Music Missions (realtime, bisa lama!)
-[1]Viska       |16:28:05 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Viska       |16:28:06 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Viska       |16:28:06 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Viska       |16:28:06 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Viska       |23:21:07 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Viska       |23:21:08 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Viska       |23:21:08 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Viska       |23:21:08 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Viska menjalankan: Claim Missions
-[1]Viska       |16:28:06 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Viska       |16:28:06 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Viska       |16:28:06 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Viska       |23:21:08 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Viska       |23:21:08 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Viska       |23:21:08 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Viska menjalankan: Check Eligibility
 
 --- eligibility [1]Viska ---
-  @viskamiranda | score=3610 rank=2209
-  tasks    [#-------------------] 1/20
+  @viskamiranda | score=3810 rank=2076
+  tasks    [################----] 18/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -87,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Viska menjalankan: Read Manga
-[1]Viska       |16:28:08 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Viska       |23:21:10 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Viska menjalankan: Get Gift
-[1]Viska       |16:28:10 | 30-11-2026| gift: 3/12 belum diterima
-[1]Viska       |16:28:11 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Viska       |16:28:13 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Viska       |16:28:16 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viska       |23:21:12 | 01-12-2026| gift: 3/12 belum diterima
+[1]Viska       |23:21:12 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viska       |23:21:15 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viska       |23:21:17 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Viska menjalankan: Setup Profile
-[1]Viska       |16:28:19 | 30-11-2026| profile: bio="https://x.com/viskamiranda" fav=kagura rewardAt=1791689218
-[1]Viska       |16:28:19 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Viska       |23:21:20 | 01-12-2026| profile: bio="https://x.com/viskamiranda" fav=kagura rewardAt=1791689218
+[1]Viska       |23:21:20 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Viska menjalankan: Bind Wallet
-[1]Viska       |16:28:19 | 30-11-2026| wallet: sudah terikat DB8DtGHirG... (solana)
+[1]Viska       |23:21:20 | 01-12-2026| wallet: sudah terikat DB8DtGHirG... (solana)
 
 == RINGKASAN ==
-- Viska: daily=claimed | tasks OK 20/20 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Viska: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
